@@ -10,5 +10,5 @@ jobs:
             uses: actions/setup-java@v4
            -name: Set up JDK 17
               -name: Setup Android SDK
-              -uses: android-actions/setup-android@v3
-               run: yes "y" | sdkmanager--update "platforms; android-36" "ndk;26.1.10909125"
+              -uses: android-actions/setup-android@v4
+               run: yes "y" | sdkmanager--licenses && yes "y" | sdkmanager "platform-tools platforms; android-34 build-tools;34.0.0
