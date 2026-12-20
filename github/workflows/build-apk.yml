@@ -21,7 +21,7 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
         with:
-          license: accept
+          licenses: 'android-sdk-license-.+'
 
       - name: Accept Android SDK licenses
         run: |
