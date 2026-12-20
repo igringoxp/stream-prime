@@ -11,4 +11,4 @@ jobs:
            -name: Set up JDK 17
                      -name: Accept Android SDK licenses
                                  run: |
-                      yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
+                      yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
